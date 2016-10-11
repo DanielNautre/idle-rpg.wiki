@@ -1,4 +1,4 @@
-## About
+## About Idle RPG
 
 Idle RPG is game that is not a game.
 
